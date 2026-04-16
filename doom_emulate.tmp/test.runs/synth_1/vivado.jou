@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Mon Apr 13 21:01:37 2026
+# Process ID         : 1742055
+# Current directory  : /scratch/doom_emulate/doom_emulate.tmp/test.runs/synth_1
+# Command line       : vivado -log DOOOM_WRAP_v.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source DOOOM_WRAP_v.tcl
+# Log file           : /scratch/doom_emulate/doom_emulate.tmp/test.runs/synth_1/DOOOM_WRAP_v.vds
+# Journal file       : /scratch/doom_emulate/doom_emulate.tmp/test.runs/synth_1/vivado.jou
+# Running On         : ece010.ece.local.cmu.edu
+# Platform           : RedHatEnterprise
+# Operating System   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+# Processor Detail   : Intel(R) Xeon(R) CPU E5-2640 v4 @ 2.40GHz
+# CPU Frequency      : 3400.000 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 40
+# Host memory        : 134393 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 142983 MB
+# Available Virtual  : 129919 MB
+#-----------------------------------------------------------
+source DOOOM_WRAP_v.tcl -notrace

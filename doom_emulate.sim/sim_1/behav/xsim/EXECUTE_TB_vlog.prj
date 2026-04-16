@@ -1,0 +1,9 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/interface/csrc" --include "../../../../../../afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/defines" \
+"../../../../../../afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

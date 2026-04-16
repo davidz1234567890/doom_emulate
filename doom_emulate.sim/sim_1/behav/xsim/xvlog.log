@@ -1,0 +1,22 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv" into library xil_defaultlib
+ERROR: [VRFC 10-4982] syntax error near '}' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:42]
+ERROR: [VRFC 10-4982] syntax error near 'entry' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:58]
+ERROR: [VRFC 10-4982] syntax error near '}' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:75]
+ERROR: [VRFC 10-4982] syntax error near '}' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:91]
+INFO: [VRFC 10-311] analyzing module EXECUTE_TB
+ERROR: [VRFC 10-4982] syntax error near 'logic' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:123]
+ERROR: [VRFC 10-8549] SystemVerilog keyword 'logic' used in incorrect context [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:123]
+ERROR: [VRFC 10-4982] syntax error near 'completed_instr' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:126]
+ERROR: [VRFC 10-4982] syntax error near 'external_completes' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:131]
+ERROR: [VRFC 10-4982] syntax error near 'logic' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:140]
+ERROR: [VRFC 10-8549] SystemVerilog keyword 'logic' used in incorrect context [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:140]
+ERROR: [VRFC 10-4982] syntax error near 'logic' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:142]
+ERROR: [VRFC 10-8549] SystemVerilog keyword 'logic' used in incorrect context [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:142]
+ERROR: [VRFC 10-4982] syntax error near 'random_wave_gen' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:170]
+ERROR: [VRFC 10-9037] illegal declaration without an explicit type name; assuming type 'logic' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:171]
+ERROR: [VRFC 10-4982] syntax error near 'int' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:173]
+ERROR: [VRFC 10-8549] SystemVerilog keyword 'int' used in incorrect context [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:173]
+ERROR: [VRFC 10-4982] syntax error near 'unresolve_dependencies' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:182]
+ERROR: [VRFC 10-4982] syntax error near 'int' [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:183]
+ERROR: [VRFC 10-8549] SystemVerilog keyword 'int' used in incorrect context [/afs/ece.cmu.edu/usr/dzhang2/Private/18240/Doom-Tapeout-S26/test/execute_tb.sv:183]
+INFO: [#UNDEF] Sorry, too many errors..
